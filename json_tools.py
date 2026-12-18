@@ -132,7 +132,7 @@ def xml_to_json(xml_text):
         raise ValueError(f"Некорректный XML: {error}") from error
 
 
-def main():
+def run_json_tools():
     command = input("Режим (scan / json / xml): ").strip().lower()
     try:
         if command == "scan":
@@ -146,7 +146,3 @@ def main():
             print("Нет такого режима.")
     except (OSError, ValueError) as error:
         print(error)
-
-
-if __name__ == "__main__":
-    main()
